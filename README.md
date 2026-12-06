@@ -87,8 +87,3 @@ app/Http/Middleware   RoleMiddleware
 database/migrations   struktur tabel     database/seeders  data contoh
 resources/views       tampilan Blade     routes/web.php    daftar route
 ```
-
-## Catatan penggunaan AI / referensi
-
-_(Isi sesuai ketentuan tugas: sebutkan bila memakai AI atau tutorial. Kerangka awal projek ini dibantu
-Claude (Anthropic), lalu dipelajari dan disesuaikan oleh penyusun.)_
