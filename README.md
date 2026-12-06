@@ -5,7 +5,7 @@ pengembalian dengan hitung denda otomatis, dan laporan peminjaman.
 
 - **Mata kuliah**: Pemrograman Web 2 (22TIF0433) - S1 Teknik Informatika, Universitas Pamulang
 - **Dosen pengampu**: Jaka Sutresna, S.Kom., M.Kom.
-- **Nama / NIM / Kelas**: _(Pedro Yong, 231011402925 07TPLP021)_
+- **Nama / NIM / Kelas**: _(Pedro Yong, 231011402925, 07TPLP021)_
 - **Judul projek**: Sistem Informasi Perpustakaan (judul no. 1)
 
 ## Fitur
